@@ -10,4 +10,4 @@ No polished hindsight here. Just the development process as it happens.
 
 *Newest entries first.*
 
-[2026-10-31](2026-10-31.md)
+[2026-10-31](https://github.com/ZFordDev/fifo-tasker/wiki/2026-10-31)

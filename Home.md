@@ -2,5 +2,5 @@
 
 We'll add more here as we go!
 
-- [Devlogs](devlogs/index)
-- [Getting Started](user-guide/Getting-Started)
+- [Devlogs](https://github.com/ZFordDev/fifo-tasker/wiki/index)
+- [Getting Started](https://github.com/ZFordDev/fifo-tasker/wiki/Getting-Started)
