@@ -1,0 +1,13 @@
+# FIFO Tasker Devlogs
+
+Welcome to the development logs!
+
+This is where I'll document the development of FIFO Tasker as it happens. The experiments, decisions, successes, and the occasional *"well, that didn't work."* 😂
+
+No polished hindsight here. Just the development process as it happens.
+
+## Devlog Index
+
+*Newest entries first.*
+
+[2026-10-31](2026-10-31.md)

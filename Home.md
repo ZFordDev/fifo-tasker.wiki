@@ -1,3 +1,6 @@
-Welcome to the fifo-tasker wiki!
+# Welcome to the FIFO Tasker Wiki!
 
-we will add more in here as we go!
+We'll add more here as we go!
+
+- [Devlogs](devlogs/index)
+- [Getting Started](user-guide/Getting-Started)
